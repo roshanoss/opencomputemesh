@@ -8,7 +8,7 @@
   %LOCALAPPDATA%\Programs\ocm-node and adds that folder to the user PATH. No admin rights needed.
 
 .EXAMPLE
-  irm https://raw.githubusercontent.com/roshaninfordham/opencomputemesh/main/scripts/install.ps1 | iex
+  irm https://raw.githubusercontent.com/roshanoss/opencomputemesh/main/scripts/install.ps1 | iex
 
 .EXAMPLE
   $env:OCM_VERSION = 'v0.1.3'; .\install.ps1
