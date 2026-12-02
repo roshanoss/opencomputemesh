@@ -6,7 +6,7 @@ OpenComputeMesh v0.1 is a demo for trusted networks. Read the security model and
 ## Reporting a vulnerability
 
 Please report vulnerabilities privately through GitHub's
-[private vulnerability reporting](https://github.com/roshaninfordham/opencomputemesh/security/advisories/new)
+[private vulnerability reporting](https://github.com/roshanoss/opencomputemesh/security/advisories/new)
 rather than a public issue. Include the affected component (coordinator, Python agent, Rust agent, web app),
 steps to reproduce, and the impact you expect.
 
