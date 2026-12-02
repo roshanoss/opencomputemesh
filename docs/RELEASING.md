@@ -79,7 +79,7 @@ unzipped). Without it, the API works and the UI answers 404.
 
 ```bash
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/roshaninfordham/opencomputemesh/main/scripts/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/roshanoss/opencomputemesh/main/scripts/install.sh | sh
 ocm-node --help
 ```
 
