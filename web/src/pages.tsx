@@ -174,7 +174,7 @@ function ShareCompute({ initialOpen }: { initialOpen: boolean }) {
   const [error, setError] = useState<string | null>(null);
   const [open, setOpen] = useState(initialOpen);
   const origin = location.origin;
-  const install = "curl -fsSL https://raw.githubusercontent.com/roshaninfordham/opencomputemesh/main/scripts/install.sh | sh";
+  const install = "curl -fsSL https://raw.githubusercontent.com/roshanoss/opencomputemesh/main/scripts/install.sh | sh";
   const command = `${install}\nocm-node --coordinator ${origin} --name "my-laptop"`;
   const make = async () => {
     setError(null);
@@ -199,7 +199,7 @@ function ShareCompute({ initialOpen }: { initialOpen: boolean }) {
           </Step>
           <Step n={3} title="Install the agent and run it">
             <div className="flex flex-wrap items-center gap-2"><code className="block grow whitespace-pre-wrap rounded bg-paper px-3 py-2 font-mono text-[13px]">{command}</code><CopyButton text={command} /></div>
-            <p className="mt-1.5 text-xs text-muted">The installer verifies the release checksum, uses no sudo and never edits your shell config. Already have <code>ocm-node</code>? Skip the first line. On Windows, run <code>irm https://raw.githubusercontent.com/roshaninfordham/opencomputemesh/main/scripts/install.ps1 | iex</code> in PowerShell instead.</p>
+            <p className="mt-1.5 text-xs text-muted">The installer verifies the release checksum, uses no sudo and never edits your shell config. Already have <code>ocm-node</code>? Skip the first line. On Windows, run <code>irm https://raw.githubusercontent.com/roshanoss/opencomputemesh/main/scripts/install.ps1 | iex</code> in PowerShell instead.</p>
             <p className="mt-1.5 text-xs text-muted">It lists your installed models and asks which to share, then asks for the token. Your node appears below within a few seconds.</p>
           </Step>
         </ol>
