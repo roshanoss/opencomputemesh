@@ -1,7 +1,7 @@
 #!/bin/sh
 # Install ocm-node from OpenComputeMesh GitHub releases.
 #
-#   curl -fsSL https://raw.githubusercontent.com/roshaninfordham/opencomputemesh/main/scripts/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/roshanoss/opencomputemesh/main/scripts/install.sh | sh
 #
 # Picks the build for this machine, verifies it against the release's SHA256SUMS.txt, and puts
 # the binary in ~/.local/bin (or OCM_INSTALL_DIR). No sudo, no shell-config edits.
@@ -71,7 +71,7 @@ map_asset() {
         *) die "unsupported Linux architecture: $ARCH (only x86_64 has a build)" ;;
       esac ;;
     MINGW*|MSYS*|CYGWIN*)
-      die "this is the macOS/Linux installer. On Windows run install.ps1 in PowerShell: irm https://raw.githubusercontent.com/roshaninfordham/opencomputemesh/main/scripts/install.ps1 | iex" ;;
+      die "this is the macOS/Linux installer. On Windows run install.ps1 in PowerShell: irm https://raw.githubusercontent.com/roshanoss/opencomputemesh/main/scripts/install.ps1 | iex" ;;
     *)
       die "unsupported operating system: $OS (macOS, Linux and Windows are supported)" ;;
   esac
