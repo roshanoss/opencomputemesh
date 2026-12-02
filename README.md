@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/roshaninfordham/opencomputemesh/actions/workflows/ci.yml"><img src="https://github.com/roshaninfordham/opencomputemesh/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/roshanoss/opencomputemesh/actions/workflows/ci.yml"><img src="https://github.com/roshanoss/opencomputemesh/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache-2.0"></a>
   <img src="https://img.shields.io/badge/python-3.12%2B-2457d6.svg" alt="Python 3.12+">
   <img src="https://img.shields.io/badge/rust-node%20agent-15201d.svg" alt="Rust node agent">
@@ -19,7 +19,7 @@ what the runtime reported, and the credits that moved.
 Opening the coordinator shares nothing. Compute exists only while an agent is running, and that agent
 dials out, so there are no ports to open and nothing to install to ask for a token.
 
-**[Watch the 2-minute demo](https://www.youtube.com/watch?v=pevKYZLvLoE)** · [Architecture](docs/ARCHITECTURE.md) · [Releases](https://github.com/roshaninfordham/opencomputemesh/releases)
+**[Watch the 2-minute demo](https://www.youtube.com/watch?v=pevKYZLvLoE)** · [Architecture](docs/ARCHITECTURE.md) · [Releases](https://github.com/roshanoss/opencomputemesh/releases)
 
 ## What runs today
 
@@ -37,10 +37,10 @@ Nothing is code-signed yet. See [docs/RELEASING.md](docs/RELEASING.md).
 ## Quick start
 
 **1. Host a network.** One machine with Python 3.12+ and [uv](https://docs.astral.sh/uv/). The wheel
-does not contain the web app, so fetch both assets from [the latest release](https://github.com/roshaninfordham/opencomputemesh/releases).
+does not contain the web app, so fetch both assets from [the latest release](https://github.com/roshanoss/opencomputemesh/releases).
 
 ```bash
-BASE=https://github.com/roshaninfordham/opencomputemesh/releases/download/v0.1.3
+BASE=https://github.com/roshanoss/opencomputemesh/releases/download/v0.1.3
 curl -LO $BASE/opencomputemesh-0.1.3-py3-none-any.whl
 curl -LO $BASE/opencomputemesh-web-0.1.3.zip
 unzip -q opencomputemesh-web-0.1.3.zip -d web/dist
@@ -54,7 +54,7 @@ It prints `Join path: /join/<code>` and binds `127.0.0.1:8000` unless you set `O
 with one command. It dials out and opens no ports.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/roshaninfordham/opencomputemesh/main/scripts/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/roshanoss/opencomputemesh/main/scripts/install.sh | sh
 ollama pull qwen2.5:1.5b
 ocm-node --coordinator https://your-coordinator --models qwen2.5:1.5b --name my-laptop
 ```
@@ -62,7 +62,7 @@ ocm-node --coordinator https://your-coordinator --models qwen2.5:1.5b --name my-
 Windows, in PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/roshaninfordham/opencomputemesh/main/scripts/install.ps1 | iex
+irm https://raw.githubusercontent.com/roshanoss/opencomputemesh/main/scripts/install.ps1 | iex
 ```
 
 The installer picks the build for the machine, verifies it against the release's `SHA256SUMS.txt`, puts
@@ -71,7 +71,7 @@ uses `sudo`, never edits your shell config, and if the directory is not on `PATH
 add. Create the enrollment token under Machines → Share my compute when the agent asks for it. The binary
 is unsigned: macOS accepts the curl download, Windows SmartScreen may warn once. Pin a release with
 `OCM_VERSION=v0.1.3`, or skip the script and take the file for the machine from
-[the latest release](https://github.com/roshaninfordham/opencomputemesh/releases):
+[the latest release](https://github.com/roshanoss/opencomputemesh/releases):
 `macos-apple-silicon`, `macos-intel`, `linux-x64` (static, so the glibc version does not matter) and
 `windows-x64.exe`. There is no Linux arm64 build yet; the Python agent runs there via `uv`, or build from
 source.
